@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOR MARYAM 💖</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #1e1e1e;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+      transition: background 0.8s ease;
+    }
+
+    img {
+      width: 130px;
+      height: auto;
+      margin-bottom: 25px;
+      animation: float 3s ease-in-out infinite;
+      border-radius: 8px;
+    }
+
+    .shadow-img {
+      width: 260px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      animation: none;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    p {
+      font-size: 18px;
+      color: #1e2a5e;
+      margin: 0 20px 25px 20px;
+      line-height: 1.6;
+      opacity: 0;
+      animation: fadeIn 1.5s forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    button {
+      background-color: #1e2a5e;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #283b8b;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slide 1 -->
+  <div id="slide1" class="slide">
+    <img src="images/love.png" alt="Love Character" />
+    <p>Maryam azokhchm atazmed manaya 💞</p>
+    <button onclick="nextSlide(2)">Open it 💌</button>
+  </div>
+
+  <!-- Slide 2 -->
+  <div id="slide2" class="slide hidden">
+    <img src="images/lovee.png" alt="Love Character" />
+    <p>MARYAM ZIN ENO TAMGHAT ENO LMOSTA9BALIYA 💍💗</p>
+    <button onclick="nextSlide(3)">Next 💕</button>
+  </div>
+
+  <!-- Slide 3 -->
+  <div id="slide3" class="slide hidden">
+    <img src="images/love5.png" alt="Heart" />
+    <p>AZOKH AMENIKH ELA NCH TKHSEKHCHM ATAAAAAAAAAAAAS 😚💖</p>
+    <button onclick="nextSlide(4)">Continue ❤️‍🔥</button>
+  </div>
+
+  <!-- Slide 4 -->
+  <div id="slide4" class="slide hidden">
+    <img src="images/love4.png" alt="Love" />
+    <p>ZI NHA ECHM ZRIKH DAYS, O 3CH9EKHCHM 💞<br>OR ENO A9ATH YRSA9 AK OR NEM 💫</p>
+    <button onclick="nextSlide(5)">Last one 💫</button>
+  </div>
+
+  <!-- Slide 5 (Envelope Page) -->
+  <div id="slide5" class="slide hidden">
+    <img src="images/love3.png" alt="Envelope" />
+    <p>Azm tanita... 💌</p>
+    <button onclick="nextSlide(6)">Okay baby 💕</button>
+  </div>
+
+  <!-- Slide 6 (Shadow Couple Page) -->
+  <div id="slide6" class="slide hidden">
+    <img src="images/love7.jpg" alt="Shadow Couple" class="shadow-img" />
+    <p style="font-size: 20px; font-weight: bold; color: #1e2a5e;">
+      You deserve all the love in the world, today and always 🤍
+    </p>
+    <p style="font-size: 15px; color: #3c4a85;">Me + You = Forever ♾️💑</p>
+    <button onclick="nextSlide(7)">Next 🌙</button>
+  </div>
+
+  <!-- Slide 7 (LOVE Page - Final) -->
+  <div id="slide7" class="slide hidden">
+    <img src="images/love8.jpg" alt="Final Love" class="shadow-img" />
+    <p style="font-size: 20px; font-weight: bold; color: #1e2a5e;">
+      3MAS ADATOKH MANAYA A TAMGHAT ENO 🤍✨
+    </p>
+    <p style="font-size: 15px; color: #3c4a85;">
+      IN SHA ALLAH ATIRI T3AJBAM LMOFAJAYA AZIN ZNO 💖🌹
+    </p>
+    <button onclick="restart()">THE END (♡˙︶˙♡)</button>
+  </div>
+
+  <script>
+    function nextSlide(n) {
+      const slides = document.querySelectorAll('.slide');
+      slides.forEach(slide => slide.classList.add('hidden'));
+      document.getElementById(`slide${n}`).classList.remove('hidden');
+    }
+
+    function restart() {
+      const slides = document.querySelectorAll('.slide');
+      slides.forEach(slide => slide.classList.add('hidden'));
+      document.getElementById('slide1').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
